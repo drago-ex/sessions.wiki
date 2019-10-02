@@ -13,4 +13,5 @@ $sessionSection->addValue = 'Value';
 ```
 
 **Nette sessions documentation:**
+
 [https://doc.nette.org/en/2.4/sessions](https://doc.nette.org/en/2.4/sessions)
