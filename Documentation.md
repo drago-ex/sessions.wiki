@@ -1,4 +1,4 @@
-## Service registration
+**Service registration**
 ```
 services:
 
