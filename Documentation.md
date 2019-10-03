@@ -12,6 +12,6 @@ $sessionSection = $this->sessions->getSessionSection();
 $sessionSection->addValue = 'Value';
 ```
 
-**Nette sessions documentation:**
+**Documentation:**
 
 [https://doc.nette.org/en/2.4/sessions](https://doc.nette.org/en/2.4/sessions)
