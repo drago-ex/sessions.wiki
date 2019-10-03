@@ -1,4 +1,4 @@
-**Service registration:**
+**Service registration**
 ```
 services:
 
@@ -6,7 +6,7 @@ services:
 	- Drago\Http\Sessions(@Nette\Http\Session, 'namespace')
 ```
 
-**An example of how to insert a value into sessions:**
+**An example of how to insert a value into sessions**
 ```php
 $sessionSection = $this->sessions->getSessionSection();
 $sessionSection->addValue = 'Value';
