@@ -2,13 +2,13 @@
 ```
 services:
 
-	# using sessions outside the presenter
-	- Drago\Http\Sessions(@Nette\Http\Session, 'namespace')
+	# using session outside the presenter
+	- Drago\Http\Session(@Nette\Http\Session, 'namespace')
 ```
 
 **An example of how to insert a value into sessions**
 ```php
-$sessionSection = $this->sessions->getSessionSection();
+$sessionSection = $this->session->getSessionSection();
 $sessionSection->addValue = 'Value';
 ```
 
