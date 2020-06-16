@@ -3,7 +3,7 @@
 services:
 
 	# using session outside the presenter
-	- Drago\Http\Session(@Nette\Http\Session, 'namespace')
+	- Drago\Http\ExtraSession(@Nette\Http\Session, 'namespace')
 ```
 
 **An example of how to insert a value into sessions**
